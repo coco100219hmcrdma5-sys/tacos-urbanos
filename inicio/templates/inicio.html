@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <span class="text-[10px] tracking-widest bg-orange-500/20 text-orange-300 px-3 py-1 rounded-full border border-orange-500/30">🔥 EL SABOR TRADICIONAL DE MÉXICO</span>
+    <h1 class="text-5xl font-black leading-none mt-4 text-white">Los mejores <span class="text-white">tacos de</span> <span class="text-gradient">Guisado Casero</span> en tu mesa.</h1>
+    <p class="text-sm text-gray-400 mt-4">Servidos en tortilla doble caliente, hechos a mano con sazón tradicional. Pidelos directo al WhatsApp del taquero.</p>
+    <div class="flex gap-3 mt-6">
+      <a href="/menu/" class="bg-orange-400 hover:bg-orange-500 text-white px-5 py-3 rounded-lg text-sm font-bold">Ver Menú Completo</a>
+      <button onclick="pedirGeneral()" class="glass-card px-5 py-3 rounded-lg text-sm font-bold border border-white/20">💬 Escribir al Taquero</button>
+    </div>
+  </div>
+  <div class="relative">
+    <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?q=80&w=800" class="rounded-2xl w-full h-[380px] object-cover">
+    <div class="absolute bottom-4 left-4 right-4 glass-card p-3 rounded-xl">
+      <p class="text-[9px] text-yellow-400">ESPECIALIDAD DE HOY</p>
+      <p class="text-sm font-bold text-white">Chicharrón en Salsa Verde + Arroz</p>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="bg-[#1E1E1E] py-16 px-6">
+  <div class="max-w-5xl mx-auto">
+    <p class="text-center text-[9px] text-emerald-400">RESPUESTA INMEDIATA</p>
+    <h2 class="text-center text-2xl font-black text-white">Contacto Directo con el Taquero</h2>
+    <p class="text-center text-xs text-gray-400">Completa este formulario sencillo y te redirigiremos a WhatsApp con tu pedido armado.</p>
+    <div class="grid md:grid-cols-2 gap-6 mt-8">
+      <div class="relative"><img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?q=80&w=600" class="rounded-xl h-[340px] object-cover w-full"><div class="absolute bottom-4 left-4 glass-card p-3 rounded-xl"><p class="text-white text-sm font-bold">💬 ¿Tienes hambre o un evento?</p><p class="text-[11px] text-gray-300">Atención rápida y personalizada directo en tu celular.</p></div></div>
+      <div class="glass-card p-6 rounded-xl">
+        <div class="grid grid-cols-2 gap-3">
+          <div><label class="text-[10px]">Tu Nombre *</label><input id="nombre" class="w-full bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-xs mt-1" placeholder="Ej. Juan Pérez"></div>
+          <div><label class="text-[10px]">¿Qué necesitas? *</label><select id="tipo" class="w-full bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-xs mt-1"><option>Hacer un pedido para hoy</option><option>Cotizar taquiza</option><option>Duda</option></select></div>
+        </div>
+        <label class="text-[10px] mt-3 block">Detalle de tu Mensaje o Pedido *</label><textarea id="mensaje" class="w-full bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-xs mt-1 h-24" placeholder="Ej. Hola taquero, quiero 3 tacos de chicharrón verde y 2 de milanesa para recoger a las 2:00 pm..."></textarea>
+        <button onclick="enviarWhatsApp()" class="w-full mt-4 bg-emerald-500 hover:bg-emerald-400 text-white py-3 rounded-lg text-xs font-bold">💬 Enviar Mensaje al WhatsApp Directo</button>
+        <p class="text-[9px] text-gray-500 mt-2 text-center">Se enviará a: 56 1128 3343</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,19 @@
+.glass-card{
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.glass-card:hover{
+  background: rgba(255,255,255,0.09);
+  border-color: rgba(255,255,255,0.15);
+}
+.text-gradient{
+  background: linear-gradient(135deg, #FF5722 0%, #FFC107 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+html{scroll-behavior: smooth;}

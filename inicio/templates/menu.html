@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="bg-[#1E1E1E] py-16 px-6">
+  <div class="max-w-7xl mx-auto">
+    <p class="text-center text-[10px] tracking-widest text-orange-400">NUESTRA VARIEDAD</p>
+    <h2 class="text-center text-3xl font-black text-white">Menú de Tacos de Guisados</h2>
+    <p class="text-center text-xs text-gray-400 mt-2">Todos nuestros tacos incluyen su camita de arroz rojo o frijoles refritos y salsa a elegir.</p>
+    <div class="flex justify-center gap-2 mt-6">
+      <button class="filtro bg-orange-400 text-white px-4 py-1 rounded-full text-xs" data-f="todos">Todos</button>
+      <button class="filtro glass-card px-4 py-1 rounded-full text-xs" data-f="clasico">Clásicos</button>
+      <button class="filtro glass-card px-4 py-1 rounded-full text-xs" data-f="picosito">Picositos 🌶️</button>
+      <button class="filtro glass-card px-4 py-1 rounded-full text-xs" data-f="veggie">Sin Carne / Veggie</button>
+    </div>
+    <div class="grid md:grid-cols-3 gap-4 mt-8" id="grid-tacos">
+      <div class="glass-card p-5 rounded-xl" data-cat="clasico"><div class="flex justify-between"><h3 class="font-bold text-white text-sm">Chicharrón en Salsa Verde</h3><span class="text-yellow-400 text-xs">$25 MXN</span></div><p class="text-[11px] text-gray-400 mt-2">Chicharrón prensado frito en suave salsa verde de tomate frito con cilantro y nopales.</p><span class="text-[9px] bg-yellow-500/20 text-yellow-300 px-2 py-1 rounded-full mt-3 inline-block">Acompañado con arroz</span><button onclick="pedirTaco('Chicharrón en Salsa Verde')" class="w-full mt-4 border border-emerald-500/30 text-emerald-400 text-xs py-2 rounded-lg">💬 Pedir este taco</button></div>
+      <div class="glass-card p-5 rounded-xl" data-cat="clasico"><div class="flex justify-between"><h3 class="font-bold text-white text-sm">Tinga de Pollo</h3><span class="text-yellow-400 text-xs">$25 MXN</span></div><p class="text-[11px] text-gray-400 mt-2">Pechuga deshebrada sazonada con jitomate, cebolla fileteada y chipotle.</p><span class="text-[9px] bg-yellow-500/20 text-yellow-300 px-2 py-1 rounded-full mt-3 inline-block">Acompañado con frijoles</span><button onclick="pedirTaco('Tinga de Pollo')" class="w-full mt-4 border border-emerald-500/30 text-emerald-400 text-xs py-2 rounded-lg">💬 Pedir este taco</button></div>
+      <div class="glass-card p-5 rounded-xl" data-cat="picosito"><div class="flex justify-between"><h3 class="font-bold text-white text-sm">Bistec en Pasilla</h3><span class="text-yellow-400 text-xs">$28 MXN</span></div><p class="text-[11px] text-gray-400 mt-2">Trozos de bistec de res guisados con papas en salsa espesa de chile pasilla.</p><span class="text-[9px] bg-yellow-500/20 text-yellow-300 px-2 py-1 rounded-full mt-3 inline-block">Acompañado con arroz</span><button onclick="pedirTaco('Bistec en Pasilla')" class="w-full mt-4 border border-emerald-500/30 text-emerald-400 text-xs py-2 rounded-lg">💬 Pedir este taco</button></div>
+      <div class="glass-card p-5 rounded-xl" data-cat="veggie"><div class="flex justify-between"><h3 class="font-bold text-white text-sm">Rajas con Crema</h3><span class="text-yellow-400 text-xs">$24 MXN</span></div><p class="text-[11px] text-gray-400 mt-2">Tiras de chile poblano asado con elote dulce, cebolla y crema ácida.</p><span class="text-[9px] bg-green-500/20 text-green-300 px-2 py-1 rounded-full mt-3 inline-block">Opción Vegetariana</span><button onclick="pedirTaco('Rajas con Crema')" class="w-full mt-4 border border-emerald-500/30 text-emerald-400 text-xs py-2 rounded-lg">💬 Pedir este taco</button></div>
+      <div class="glass-card p-5 rounded-xl" data-cat="clasico"><div class="flex justify-between"><h3 class="font-bold text-white text-sm">Milanesa Empanizada</h3><span class="text-yellow-400 text-xs">$28 MXN</span></div><p class="text-[11px] text-gray-400 mt-2">Milanesa crujiente de cerdo o pollo cortada en tiras sobre arroz y cebollitas.</p><span class="text-[9px] bg-yellow-500/20 text-yellow-300 px-2 py-1 rounded-full mt-3 inline-block">Favorito de los clientes</span><button onclick="pedirTaco('Milanesa Empanizada')" class="w-full mt-4 border border-emerald-500/30 text-emerald-400 text-xs py-2 rounded-lg">💬 Pedir este taco</button></div>
+      <div class="glass-card p-5 rounded-xl" data-cat="veggie"><div class="flex justify-between"><h3 class="font-bold text-white text-sm">Tortitas de Ejote</h3><span class="text-yellow-400 text-xs">$24 MXN</span></div><p class="text-[11px] text-gray-400 mt-2">Tortitas capeadas de ejote bañadas en caldillo de jitomate sazonado.</p><span class="text-[9px] bg-green-500/20 text-green-300 px-2 py-1 rounded-full mt-3 inline-block">Opción Vegetariana</span><button onclick="pedirTaco('Tortitas de Ejote')" class="w-full mt-4 border border-emerald-500/30 text-emerald-400 text-xs py-2 rounded-lg">💬 Pedir este taco</button></div>
+    </div>
+  </div>
+</section>
+{% endblock %}

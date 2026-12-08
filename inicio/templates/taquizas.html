@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="max-w-5xl mx-auto px-6 py-16">
+  <div class="glass-card p-8 rounded-2xl">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <span class="text-[9px] bg-yellow-500/20 text-yellow-300 px-2 py-1 rounded-full">🔥 SERVICIO PARA FIESTAS Y REUNIONES</span>
+        <h2 class="text-3xl font-black text-white mt-2">Taquizas para tus Eventos</h2>
+        <p class="text-xs text-gray-400 mt-2">¿Tienes un cumpleaños, reunión familiar o evento de empresa? Llevamos las cazuelas calientitas hasta tu domicilio.</p>
+        <ul class="text-xs mt-4 space-y-2 text-gray-300"><li>🟠 Paquetes desde 20 hasta 200 personas.</li><li>🟠 Incluye 5 cazuelas a elegir + Arroz y Frijoles.</li><li>🟠 Tortillas calientes, salsas, limones y desechables.</li></ul>
+        <button onclick="cotizarTaquiza()" class="mt-4 bg-emerald-500 text-white px-5 py-2 rounded-lg text-xs font-bold">💬 Cotizar Taquiza por WhatsApp</button>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600" class="rounded-xl h-60 object-cover w-full">
+    </div>
+    <div class="grid md:grid-cols-2 gap-4 mt-8">
+      <div class="glass-card p-4 rounded-xl"><h4 class="text-orange-300 font-bold">Paquete 1</h4><p class="text-xs text-white">Para 30 Personas</p><p class="text-[11px] text-gray-400">4 Cazuelas de guisado a elegir + Arroz o Frijoles.</p></div>
+      <div class="glass-card p-4 rounded-xl"><h4 class="text-yellow-200 font-bold">Paquete 2</h4><p class="text-xs text-white">Para 50 Personas</p><p class="text-[11px] text-gray-400">6 Cazuelas de guisado a elegir + Arroz, Frijoles y salsas.</p></div>
+    </div>
+  </div>
+</section>
+{% endblock %}
