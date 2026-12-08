@@ -25,7 +25,11 @@ SECRET_KEY = 'django-insecure-t)k)z3)m5xl=o$853iy)yuyduc4tsg=78o6&rx2ldi3+1nmy#t
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'https://tacos-urbanos.onrender.com/',
+]
 
 
 # Application definition
